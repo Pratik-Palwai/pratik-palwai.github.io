@@ -25,7 +25,6 @@
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
 
   --radius: 8px;
-  --max-width: 860px;
 }
 
 /* Base Reset */
@@ -66,7 +65,7 @@ a:hover {
 
 /* Container */
 .container {
-  max-width: var(--max-width);
+  max-width: 1200px;
   margin: 0 auto;
   padding: 0 1.5rem;
 }
@@ -78,17 +77,9 @@ a:hover {
   }
 }
 
-/* Main Content Centering */
+/* Main Content */
 main {
   padding: 2.5rem 0 4rem;
-  text-align: center;
-}
-
-.projects-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 2rem;
-  justify-content: center;
 }
 
 /* Header & Navigation */
@@ -495,7 +486,6 @@ footer {
   padding: 2rem 0;
   color: var(--text-dim);
   font-size: 0.88rem;
-  text-align: center;
 }
 
 /* Mobile Responsiveness */
