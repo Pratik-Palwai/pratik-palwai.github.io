@@ -35,6 +35,16 @@
   padding: 0;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
 body {
   font-family: var(--font-sans);
   background-color: var(--bg);
@@ -142,6 +152,30 @@ nav a.active {
 /* Main Content */
 main {
   padding: 2.5rem 0 4rem;
+}
+
+/* Page Sections for Single-Page Layout */
+.page-section {
+  scroll-margin-top: 80px;
+  margin-bottom: 3rem;
+}
+
+.page-section:last-child {
+  margin-bottom: 0;
+}
+
+/* Section Headers within Main Content */
+.page-section .page-header {
+  margin-bottom: 2rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.page-section h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 0.4rem;
 }
 
 /* Simple Page Headers */

@@ -12,39 +12,195 @@
   <header>
     <div class="container nav-bar">
       <div class="site-title">
-        <a href="index.html">Pratik Palwai</a>
+        <a href="#about">Pratik Palwai</a>
       </div>
       <nav>
         <ul>
-          <li><a href="index.html" class="active">About</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="experience.html">Experience</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#about" class="active">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main class="container">
-    <div class="page-header">
-      <h1>Pratik Palwai</h1>
-    </div>
+    <section id="about" class="page-section">
+      <div class="page-header">
+        <h1>Pratik Palwai</h1>
+      </div>
 
-    <div class="card">
-      <h2>About Me</h2>
-      <p>
-        I am an undergraduate studying Mechanical Engineering with a minor in Information/Computer Science at the University of California, Irvine (graduating June 2028).
-      </p>
-      <p>
-        Previously I have worked on mechanical design, embedded systems, vehicle dynamics, and precision fabrication. The summer after my sophomore year, I was an Off-Road Test/Development Intern at Hyundai, where I developed and tuned traction control software for sand launches on the 2028 Hyundai Santa Fe XRT and built tools to process CANbus data.
-      </p>
+      <div class="card">
+        <h2>About Me</h2>
+        <p>
+          I am an undergraduate studying Mechanical Engineering with a minor in Information/Computer Science at the University of California, Irvine (graduating June 2028).
+        </p>
+        <p>
+          Previously I have worked on mechanical design, embedded systems, vehicle dynamics, and precision fabrication. The summer after my sophomore year, I was an Off-Road Test/Development Intern at Hyundai, where I developed and tuned traction control software for sand launches on the 2028 Hyundai Santa Fe XRT and built tools to process CANbus data.
+        </p>
+      </div>
+    </section>
 
+    <section id="experience" class="page-section">
+      <div class="page-header">
+        <h1>Experience</h1>
+      </div>
 
-    </div>
+      <!-- HYUNDAI -->
+      <div class="experience-item">
+        <div class="exp-header">
+          <div class="exp-role">Off-Road Test/Development Intern</div>
+          <div class="exp-date">June 2026/September 2026</div>
+        </div>
+        <div class="exp-company">Hyundai Motor Group</div>
+        <p>During my summer internship at Hyundai, I worked on improving off-road performance for the 2028 Santa Fe XRT. I tuned traction control software that used wheel speed and suspension sensors to estimate traction and stability, then adjusted brake pressure and powertrain torque to keep the vehicle secure on sand terrain. I also instrumented a 2025 Ford Bronco Badlands with over 75 sensors to gather benchmark data that helped engineers improve the design.</p>
+      </div>
 
+      <!-- UAV FORGE -->
+      <div class="experience-item">
+        <div class="exp-header">
+          <div class="exp-role">Aircraft Lead</div>
+          <div class="exp-date">April 2026/Present</div>
+        </div>
+        <div class="exp-company">UCI UAV Forge SUAS</div>
+        <p>As Aircraft Lead for UCI's UAV Forge team, I led the design, manufacturing, and testing of our first 4+1 fixed-wing quadplane aircraft. This project enabled autonomous takeoff and landing while improving our range from 11km to 50km through a smaller and lighter battery pack. I applied engineering first principles in Python to optimize wing sizing and mission strategy under various constraints.</p>
+      </div>
 
+      <!-- AUTONOMOUS DRONE EECS 195 -->
+      <div class="experience-item">
+        <div class="exp-header">
+          <div class="exp-role">Teaching Assistant &bull; EECS 195</div>
+          <div class="exp-date">Sept 2025/Present</div>
+        </div>
+        <div class="exp-company">UCI Department of Electrical Engineering and Computer Science</div>
+        <p>When I was a teaching assistant for EECS 195, I helped over 200 students build, code, and fly their own autonomous drones. I led lab sessions where we dove deep into Ardupilot configuration, sensor communication, and tuning. Debugging flight controller and sensor communication issues across UART and I2C interfaces was also rewarding.</p>
+      </div>
 
+      <!-- AIAA DBF -->
+      <div class="experience-item">
+        <div class="exp-header">
+          <div class="exp-role">Chief Engineer</div>
+          <div class="exp-date">Sept 2024 &ndash; April 2026</div>
+        </div>
+        <div class="exp-company">UCI AIAA Design/Build/Fly</div>
+        <p>As the Chief Engineer, I led all the technical aspects of our aircraft for each year's competition challenge. I started by creating optimization scripts in Python to maximize the plane's performance under the competition's scoring equations. From there, the team worked on subsystem design and prototyping, as well as flight testing, ensuring that each component worked seamlessly together to achieve peak performance.</p>
+      </div>
 
+      <!-- FORMULA SAE EV -->
+      <div class="experience-item">
+        <div class="exp-header">
+          <div class="exp-role">Powertrain Lead</div>
+          <div class="exp-date">Sept 2024/April 2026</div>
+        </div>
+        <div class="exp-company">UCI Formula SAE EV Racing</div>
+        <p>As Powertrain Lead for UCI's Formula SAE EV Racing team, I optimized our powertrain in Python to select the perfect motor and sprocket ratio, helping us achieve 60 mph in under 2.50 seconds - a major milestone for the team. I also guided a six-person subteam through SolidWorks design, Ansys FEA, and ASME Y14.5 drawing release for powertrain hardware, then machined mounting plates, welding tabs, sprocket adapters, and axles on manual and CNC mills and lathes. Additionally, I set up a PID control loop for coolant pumps and radiator fans in FreeRTOS using C++ and the Arduino framework to maintain optimal temperature while minimizing LV battery draw during races.</p>
+      </div>
+
+      <!-- HONORS & AWARDS -->
+      <div class="card" style="margin-top: 2rem;">
+        <h2>Awards/Certifications</h2>
+        <ul class="exp-bullets" style="list-style-type: disc;">
+          <li>SolidWorks CSWP/Certified Mechanical Design Professional</li>
+          <li>Eagle Scout/Boy Scouts of America Troop 660 (November 2023)</li>
+          <li>ROP Engineering Student of the Year/(May 2024)</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Skills</h2>
+        <div class="skills-group">
+          <span><strong>CAD/Design: </strong>SolidWorks (CSWP Certified), GD&amp;T (ASME Y14.5), FEA/CFD, XFLR5, Flow5, MATLAB</span>
+        </div>
+        <div class="skills-group">
+          <span><strong>Embedded Systems/Electronics: </strong>CANbus, Microcontrollers (RP2040, ESP32, Arduino), Raspberry Pi</span>
+        </div>
+        <div class="skills-group">
+          <span><strong>Software: </strong>Python (System Modeling, Optimization), C++ (Firmware), OpenCV, Git, Linux, LaTeX</span>
+        </div>
+        <div class="skills-group" style="margin-bottom: 0;">
+          <span><strong>Machining/Fabrication: </strong>Manual/CNC Lathes/Mills, 3D Printing</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="page-section">
+      <div class="page-header">
+        <h1>Projects</h1>
+      </div>
+
+      <!-- PROJECT: 4-AXIS CNC ROUTER -->
+      <div class="project-item cnc-project">
+        <div class="project-text">
+          <div class="project-title">Custom 36&quot; 4-Axis CNC Hot-Wire Foam Router</div>
+          <p>
+            To reduce aircraft structural weight for the AIAA Design/Build/Fly competition, our team needed to cut precision tapered, swept foam wing cores. Hand cutting produced irregular profiles and excessive epoxy weight during composite layups.
+          </p>
+          <p>
+            I designed and built a 36-inch 4-axis hot-wire CNC machine from scratch. It utilizes independent X/Y/U/V axes controlled by a Raspberry Pi RP2040 microcontroller running a custom-forked grblHAL firmware. I also wrote Python scripts to convert airfoil coordinate files (.dat) into synchronized G-code toolpaths. The resulting cores reduced composite wing structural mass by 40% while exceeding 2G load requirements.
+          </p>
+          <p>
+            For the mechanical design, I used NEMA 17 stepper motors with Trinamic 2209 drivers, connected over UART for smooth motion using stealthChop, precise microstepping, and dynamic current adjustment to minimize heat buildup without losing steps. The axes are equipped with precision timing belts and leadscrews, which are fast when needed for rapid G0 moves but precise within 0.1mm of the desired position when paired with the stepper motor/driver combination.
+          </p>
+        </div>
+        <div class="project-image-container">
+          <img src="assets/cnc_wiring.png" alt="CNC Wiring Diagram" class="project-image">
+          <img src="assets/wing_planform.png" alt="Wing Planform Design" class="project-image">
+        </div>
+      </div>
+
+      <!-- PROJECT: ELECTRIC SCOOTER -->
+      <div class="project-item">
+        <div class="project-text">
+          <div class="project-title">Electric Scooter</div>
+          <p>
+            Blank section for Electric Scooter project.
+          </p>
+        </div>
+      </div>
+
+      <!-- PROJECT: DYNAMIC THRUST STAND -->
+      <div class="project-item">
+        <img src="assets/thrust_stand_top.png" alt="Dynamic Thrust Stand" class="project-image">
+        <div class="project-text">
+          <div class="project-title">Electric Propulsion Thrust Stand 
+          </div>
+          <p>
+            Measuring dynamic thrust on small brushless drone motors is often corrupted by high-frequency motor vibration harmonics that bleed into strain gauge load cell readings.
+          </p>
+          <p>
+            I built an instrumented cantilever test stand running on an Arduino UNO microcontroller (programmed via PlatformIO in C++). The firmware implements a real-time discrete 1D Kalman filter to reject mechanical vibration noise while logging current, voltage, and thrust at 100 Hz to generate clean motor/propeller efficiency curves (g/W).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="page-section">
+      <div class="page-header">
+        <h1>Contact</h1>
+      </div>
+
+      <div class="card">
+        <ul class="contact-list">
+          <li>
+            <span class="contact-label">Email</span>
+            <a href="mailto:pratik.palwai.1@gmail.com" class="contact-value">pratik.palwai.1@gmail.com</a>
+          </li>
+          <li>
+            <span class="contact-label">LinkedIn</span>
+            <a href="https://www.linkedin.com/in/pratik-palwai/" target="_blank" rel="noopener noreferrer" class="contact-value">linkedin.com/in/pratik-palwai</a>
+          </li>
+          <li>
+            <span class="contact-label">GitHub</span>
+            <a href="https://github.com/Pratik-Palwai" target="_blank" rel="noopener noreferrer" class="contact-value">github.com/Pratik-Palwai</a>
+          </li>
+          <li>
+            <span class="contact-label">GrabCAD (3D Models)</span>
+            <a href="https://grabcad.com/pratik.palwai-1/models" target="_blank" rel="noopener noreferrer" class="contact-value">grabcad.com/pratik.palwai-1/models</a>
+          </li>
+        </ul>
+      </div>
+    </section>
   </main>
 
   <footer>
