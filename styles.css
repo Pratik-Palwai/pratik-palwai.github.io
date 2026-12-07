@@ -248,6 +248,46 @@ p {
   border-color: var(--border-focus);
 }
 
+/* Card with image on the right */
+.card-with-image {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.card-image-right {
+  width: 40%;
+  max-width: 380px;
+  flex-shrink: 0;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  object-fit: cover;
+}
+
+.card-content {
+  flex: 1;
+  min-width: 0;
+  text-align: left;
+}
+
+.card-content h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text-main);
+  margin: 1.25rem 0 0.5rem;
+}
+
+@media (max-width: 650px) {
+  .card-with-image {
+    flex-direction: column;
+  }
+
+  .card-image-right {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
 /* Project Entry with Image & Text */
 .project-item {
   background-color: var(--bg-card);
@@ -268,7 +308,7 @@ p {
 @media (min-width: 768px) {
   .project-item {
     flex-direction: row;
-    align-items: flex-start;
+    align-items: center;
   }
   
   .project-text {
@@ -395,6 +435,39 @@ p {
   border-color: var(--border-focus);
 }
 
+/* Experience item with image on the left */
+.exp-with-image {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.exp-image {
+  width: 40%;
+  max-width: 380px;
+  flex-shrink: 0;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  object-fit: cover;
+}
+
+.exp-content {
+  flex: 1;
+  min-width: 0;
+  text-align: left;
+}
+
+@media (max-width: 650px) {
+  .exp-with-image {
+    flex-direction: column;
+  }
+
+  .exp-image {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
 .exp-header {
   display: flex;
   justify-content: space-between;
@@ -428,10 +501,17 @@ ul.exp-bullets {
   color: var(--text-muted);
   font-size: 0.93rem;
   line-height: 1.6;
+  list-style: none;
 }
 
 ul.exp-bullets li {
   margin-bottom: 0.4rem;
+}
+
+ul.exp-bullets li::before {
+  content: "\2013";
+  margin-right: 0.5rem;
+  color: var(--purple);
 }
 
 /* Skills List */
