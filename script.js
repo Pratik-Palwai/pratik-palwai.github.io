@@ -22,4 +22,6 @@ function setActiveLink() {
 }
 
 window.addEventListener("scroll", setActiveLink, { passive: true });
-window.addEventListener("load", setActiveLink);
+window.addEventListener("load", () => {
+  setActiveLink();
+});
